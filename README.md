@@ -17,9 +17,7 @@ Aplikasi sederhana berbasis Python untuk merangkum artikel panjang atau video Yo
 - **Framework:** Streamlit
 - **Libraries:** Newspaper3k, YouTube Transcript API
 
-## 🚀 Cara Menjalankan
-1. Clone repository ini:
-   ```bash
-  
+
+
 
 
