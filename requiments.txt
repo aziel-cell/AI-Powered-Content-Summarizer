@@ -1,4 +1,5 @@
 streamlit
-google-generativeai
+google-genai
 youtube-transcript-api
 newspaper3k
+lxml_html_clean
